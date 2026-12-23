@@ -1,0 +1,7 @@
+{
+"id": "TC_001",
+"title": "verify login success",
+"preconditions": "chrome browser",
+"steps": "open-click-insert-check",
+"expected": "login success"
+}
